@@ -1,8 +1,8 @@
 import cv2
 
 from hand_tracker import HandTracker
-from PyProjects.shape_drawer import ShapeDrawer
-from PyProjects.shape3d import Shape3D
+from shape_drawer import ShapeDrawer
+from shape3d import Shape3D
 
 
 def main():
